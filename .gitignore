@@ -1,0 +1,9 @@
+﻿# code only - client data (.pzfx, .prism, .docx, outputs, graphs) must never be committed
+*
+!.gitignore
+!README.md
+!*/
+!prism_extractor/*.py
+!report_generator/*.py
+prism_extractor/accuracy_check.py
+prism_extractor/try_tmp2.py
